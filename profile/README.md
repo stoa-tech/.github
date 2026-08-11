@@ -1,6 +1,6 @@
 <div align="center">
     <a href="https://www.stoa-tech.com">
-        <img src="https://raw.githubusercontent.com/stoa-tech/stoa_landing/main/docs/assets/branding/stoa-landing.png" width="900" alt="Stoa Products example output">
+        <img src="https://raw.githubusercontent.com/stoa-tech/.github/main/docs/assets/branding/stoa-landing.png" width="900" alt="Stoa Products example output">
     </a>
 </div>
 
